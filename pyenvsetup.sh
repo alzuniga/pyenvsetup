@@ -211,7 +211,7 @@ function upd_upgrd_all_pkgs(){
     echo -e "\n##### PACKAGE MANAGER UPGRADE #####\n"
     upgradeable_packages=$(sudo apt list -u -q 2>/dev/null | grep "/" | cut -d "/" -f1)
     
-    if [[ -n "$updgradeable_packages" ]]; then
+    if [[ -n "$upgradeable_packages" ]]; then
         echo -e "[+] Upgradeable Packages:\n"
         echo -e "$upgradeable_packages\n"
 
